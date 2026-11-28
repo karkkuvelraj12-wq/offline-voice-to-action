@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+*.wav
+models/
+voices/
+actions/document_index.db
